@@ -1,0 +1,81 @@
+{
+    "tasks": [
+        {
+            "label": "Build Variant 1 (a1_b1)",
+            "type": "cppbuild",
+            "command": "C:\\msys64\\ucrt64\\bin\\g++.exe", 
+            "args": [
+                "-fdiagnostics-color=always",
+                "-g",
+                "-std=c++17",
+                "${workspaceFolder}/variant-1/a1_b1.cpp",
+                "-o",
+                "${workspaceFolder}/variant-1/a1_b1.exe",
+                "-lpthread"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/variant-1"
+            },
+            "problemMatcher": ["$gcc"],
+            "group": "build"
+        },
+        {
+            "label": "Build Variant 2 (a2_b1)",
+            "type": "cppbuild",
+            "command": "C:\\msys64\\ucrt64\\bin\\g++.exe", 
+            "args": [
+                "-fdiagnostics-color=always",
+                "-g",
+                "-std=c++17",
+                "${workspaceFolder}/variant-2/a2_b1.cpp",
+                "-o",
+                "${workspaceFolder}/variant-2/a2_b1.exe",
+                "-lpthread"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/variant-2"
+            },
+            "problemMatcher": ["$gcc"],
+            "group": "build"
+        },
+        {
+            "label": "Build Variant 3 (a1_b2)",
+            "type": "cppbuild",
+            "command": "C:\\msys64\\ucrt64\\bin\\g++.exe", 
+            "args": [
+                "-fdiagnostics-color=always",
+                "-g",
+                "-std=c++17",
+                "${workspaceFolder}/variant-3/a1_b2.cpp",
+                "-o",
+                "${workspaceFolder}/variant-3/a1_b2.exe",
+                "-lpthread"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/variant-3"
+            },
+            "problemMatcher": ["$gcc"],
+            "group": "build"
+        },
+        {
+            "label": "Build Variant 4 (a2_b2)",
+            "type": "cppbuild",
+            "command": "C:\\msys64\\ucrt64\\bin\\g++.exe", 
+            "args": [
+                "-fdiagnostics-color=always",
+                "-g",
+                "-std=c++17",
+                "${workspaceFolder}/variant-4/a2_b2.cpp",
+                "-o",
+                "${workspaceFolder}/variant-4/a2_b2.exe",
+                "-lpthread"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/variant-4"
+            },
+            "problemMatcher": ["$gcc"],
+            "group": "build"
+        }
+    ],
+    "version": "2.0.0",
+}

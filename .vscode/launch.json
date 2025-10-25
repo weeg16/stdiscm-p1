@@ -1,0 +1,89 @@
+{
+    "configurations": [
+        {
+            "name": "Debug Variant 1 (a1_b1)",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/variant-1/a1_b1.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/variant-1",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:\\msys64\\ucrt64\\bin\\gdb.exe",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ],
+            "preLaunchTask": "Build Variant 1 (a1_b1)"
+        },
+        {
+            "name": "Debug Variant 2 (a2_b1)",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/variant-2/a2_b1.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/variant-2",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:\\msys64\\ucrt64\\bin\\gdb.exe", 
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ],
+            "preLaunchTask": "Build Variant 2 (a2_b1)" 
+        },
+        {
+            "name": "Debug Variant 3 (a1_b2)",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/variant-3/a1_b2.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/variant-3",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:\\msys64\\ucrt64\\bin\\gdb.exe", 
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ],
+            "preLaunchTask": "Build Variant 3 (a1_b2)"
+        },
+        {
+            "name": "Debug Variant 4 (a2_b2)",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/variant-4/a2_b2.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/variant-4",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:\\msys64\\ucrt64\\bin\\gdb.exe", 
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ],
+            "preLaunchTask": "Build Variant 4 (a2_b2)" 
+        }
+    ],
+    "version": "0.2.0"
+}
